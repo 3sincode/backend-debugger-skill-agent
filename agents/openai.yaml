@@ -1,0 +1,6 @@
+interface:
+  display_name: "Backend Debugger"
+  short_description: "Debug backend failures from tiny mistakes to production architecture."
+  default_prompt: "Use $backend-debugger to reproduce this backend problem, inspect causes from smallest to largest, apply the smallest safe fix, verify it, and report evidence clearly."
+policy:
+  allow_implicit_invocation: true
